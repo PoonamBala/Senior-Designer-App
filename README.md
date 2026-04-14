@@ -2,6 +2,11 @@
 
 A stylish full-screen web application for comprehensive UX analysis of UI screenshots.
 
+<img width="778" height="883" alt="image" src="https://github.com/user-attachments/assets/325ca2a3-f257-4f4f-8d4d-e5251e0d85b3" />
+<img width="782" height="462" alt="image" src="https://github.com/user-attachments/assets/d18ae000-1500-44da-bd32-2b7c8cec0bea" />
+
+
+
 ## Features
 
 - Upload UI screenshots with zoom controls
