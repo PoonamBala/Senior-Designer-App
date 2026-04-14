@@ -74,5 +74,3 @@ A stylish full-screen web application for comprehensive UX analysis of UI screen
 5. View results in organized cards with emojis
 6. Export results as JSON, share links, or compare UIs
 7. Explore additional features in the bottom section
-
-Note: All analysis is currently mocked. For real AI-powered analysis, integrate with backend services and APIs.
